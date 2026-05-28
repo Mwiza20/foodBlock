@@ -1,0 +1,7 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+chain-config.js
+chain-config.json
+.env
